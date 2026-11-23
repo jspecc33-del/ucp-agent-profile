@@ -1,0 +1,10 @@
+{
+  "ucp": {
+    "version": "2026-08-25",
+    "services": {},
+    "payment_handlers": {}
+  },
+  "name": "devin-research-agent",
+  "description": "Read-only catalog research agent (Cognition Devin)",
+  "homepage": "https://devin.ai"
+}
